@@ -1,0 +1,19 @@
+{
+    "Welcome": "Bienvenido",
+    "Projects": "Proyectos",
+    "Create Project": "Crear Proyecto",
+    "Edit Project": "Editar Proyecto",
+    "Title": "Título",
+    "Description": "Descripción",
+    "Category": "Categoría",
+    "Featured Image": "Imagen Destacada",
+    "Gallery Images": "Imágenes de Galería",
+    "Project URL": "URL del Proyecto",
+    "Save": "Guardar",
+    "Update": "Actualizar",
+    "Delete": "Eliminar",
+    "Are you sure?": "¿Estás seguro?",
+    "Project deleted successfully": "Proyecto eliminado exitosamente",
+    "Project created successfully": "Proyecto creado exitosamente",
+    "Project updated successfully": "Proyecto actualizado exitosamente"
+}

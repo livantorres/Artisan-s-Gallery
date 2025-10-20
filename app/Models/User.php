@@ -83,4 +83,24 @@ class User extends Authenticatable
             $q->where('is_published', true);
         });
     }
+
+     /**
+     * Obtener enlaces sociales como array accesible
+     */
+    public function getSocialLink($platform)
+    {
+        return $this->social_links[$platform] ?? null;
+    }
+
+    /**
+     * Obtener URL del avatar o usar uno por defecto
+     */
+    public function getAvatarUrlAttribute()
+    {
+        if ($this->avatar) {
+            return asset('storage/' . $this->avatar);
+        }
+
+        return 'https://ui-avatars.com/api/?name=' . urlencode($this->name) . '&color=7F9CF5&background=EBF4FF';
+    }
 }

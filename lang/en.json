@@ -1,0 +1,19 @@
+{
+    "Welcome": "Welcome",
+    "Projects": "Projects",
+    "Create Project": "Create Project",
+    "Edit Project": "Edit Project",
+    "Title": "Title",
+    "Description": "Description",
+    "Category": "Category",
+    "Featured Image": "Featured Image",
+    "Gallery Images": "Gallery Images",
+    "Project URL": "Project URL",
+    "Save": "Save",
+    "Update": "Update",
+    "Delete": "Delete",
+    "Are you sure?": "Are you sure?",
+    "Project deleted successfully": "Project deleted successfully",
+    "Project created successfully": "Project created successfully",
+    "Project updated successfully": "Project updated successfully"
+}

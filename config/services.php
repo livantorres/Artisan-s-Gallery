@@ -35,4 +35,10 @@ return [
         ],
     ],
 
+    'unsplash' => [
+        'access_key' => env('Shi8-PqkMtg3YVeWIo_eA-MVfoe06rCo3foSBwIOL3I'),
+        'secret_key' => env('KPiGJkElE_MrQktIQy4khKxrAzCgUOFFyFz5k7rWukI'),
+        'api_url' => 'https://api.unsplash.com',
+    ],
+
 ];
